@@ -400,7 +400,7 @@ let theWholeKebab = async () => {
 				return `"${safeTag}"`;
 			});
 			var YAMLTags = tagsArrayStringed.join(`
-	- `);
+  - `);
 			let commaSeperatedArtists = artists.join(", ");
 			let title = `${track.track.name} by ${commaSeperatedArtists.replace(
 				/,(?=[^,]+$)/,
